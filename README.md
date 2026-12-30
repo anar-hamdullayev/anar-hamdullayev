@@ -8,7 +8,7 @@
 
 ---
 
-## 🔬 What gets me excited
+## What gets me excited
 
 > Concrete that heals its own cracks. Bridges that tell you when something is wrong.
 
@@ -17,7 +17,7 @@
 - 🩹 **Self-healing materials:** cracks that close on their own
 - 🏛️ **Durability:** designing for 100 years, not 10
 
-## 🧮 From load to capacity, in two small Python tools
+## From load to capacity, in two small Python tools
 
 ```text
 slab + beam geometry ──▶ rc-load-calculator ──▶ M_Ed = 208.91 kNm
@@ -35,18 +35,18 @@ reinforcement layout ──▶ section-capacity-analysis ◀┘
 
 Pure Python, standard library only. Built for learning and cross-checking, not as a replacement for a checked design.
 
-## 🧰 Toolbox
+## Toolbox
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Eurocode](https://img.shields.io/badge/Eurocode-EN%201990%20%2F%201992-1f6feb?style=for-the-badge)
 ![ASCE](https://img.shields.io/badge/ASCE-member-0a3d62?style=for-the-badge)
 ![ICE](https://img.shields.io/badge/ICE-member-8e1b2d?style=for-the-badge)
 
-## 🌍 I work in
+## I work in
 
 🇦🇿 Azerbaijani · 🇹🇷 Turkish · 🇬🇧 English · 🇰🇷 Korean
 
-## 🤝 Let's connect
+## Let's connect
 
 Open to talking about structural durability, SHM and research collaboration.
 
