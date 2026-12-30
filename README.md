@@ -1,4 +1,6 @@
-<h1 align="center">Hi, I'm Anar 👋</h1>
+<h1 align="center">Anar Hamdullayev</h1>
+
+<p align="center"><b>Civil Engineer &nbsp;·&nbsp; Structural Health Monitoring &nbsp;·&nbsp; Durable Materials</b></p>
 
 <p align="center"><i>Civil engineer in the making. I care about structures that last, and about code that checks them.</i></p>
 
