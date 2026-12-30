@@ -1,8 +1,6 @@
-<h1 align="center">Anar Hamdullayev</h1>
+<h1 align="center">You met me at a very Master's application time in my life.</h1>
 
 <p align="center"><b>Civil Engineer &nbsp;·&nbsp; Structural Health Monitoring &nbsp;·&nbsp; Durable Materials</b></p>
-
-<p align="center"><i>You met me at a very Master's application time in my life.</i></p>
 
 <p align="center">
 🎓 Baku Engineering University × Inha University &nbsp;·&nbsp; 📅 Class of 2027 &nbsp;·&nbsp; 🎯 Heading to a Master's
