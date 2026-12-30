@@ -1,4 +1,4 @@
-<h3 align="center">You met me at a very Master's application time in my life.</h3>
+<h2 align="center">You met me at a very Master's application time in my life.</h2>
 
 <p align="center"><b>Civil Engineer &nbsp;·&nbsp; Structural Health Monitoring &nbsp;·&nbsp; Durable Materials</b></p>
 
